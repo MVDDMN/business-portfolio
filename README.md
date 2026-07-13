@@ -75,6 +75,20 @@ export default defineConfig([
 
 ```
 =======
-# aidance-web
-Digital Marketing Brand Portfolio Website Project
->>>>>>> 9fdd7eada80e4ac7511bdada713f469213dfc317
+# business-portfolio
+Business Marketing Brand Project
+
+Here are some much needed steps to start the project:
+
+*Pre-requisites to be installed*
+- npm install tailwindcss @tailwindcss/vite
+- npm install react-router-dom
+- npm install framer-motion
+- npm install lucide-react
+- npm install clsx
+- npm install react-hook-form
+- npm install emailjs-com
+
+Note:
+This project is only meant to be used as a template, I didn't provide Mobile compatability or any of the things you would want for a website. Those additions are for you to add this simply just starts as the basis of any websites made with Typescript + React stack. Happy coding! ©MVDDMN 2026
+>>>>>>
