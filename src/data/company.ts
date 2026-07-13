@@ -7,31 +7,31 @@ export const companyInfo: CompanyInfo[] = [
     {
         title: "Who We Are",
         description:
-            "Aidance is a digital marketing and web design agency dedicated to helping businesses establish a strong online presence through modern, responsive, and conversion-focused websites.",
+            "Company is a leading digital solutions provider dedicated to helping businesses thrive in the online world. We specialize in creating modern websites, implementing effective SEO strategies, and delivering innovative digital marketing solutions that drive growth and success.",
     },
     {
         title: "Our Mission",
         description:
-            "To empower businesses with digital solutions that attract customers, strengthen brands, and support long-term growth.",
+            "To empower businesses with cutting-edge digital solutions that enhance their online presence, attract more customers, and achieve sustainable growth through innovative web design, SEO, and marketing strategies.",
     },
     {
         title: "Our Vision",
         description:
-            "To become a trusted creative partner for businesses seeking innovative web experiences and measurable digital success.",
+            "To be the most trusted and sought-after digital solutions partner, recognized for our creativity, expertise, and commitment to helping businesses succeed in the ever-evolving digital landscape.",
     },
 ];
 
 export const companyStats: CompanyStat[] = [
     {
-        value: "30+",
+        value: "67+",
         label: "Projects Completed",
     },
     {
-        value: "95%",
+        value: "200%",
         label: "Client Satisfaction",
     },
     {
-        value: "4+",
+        value: "67+",
         label: "Years Experience",
     },
     {

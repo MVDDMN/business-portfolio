@@ -9,23 +9,23 @@ import {
 
 export const services: Service[] = [
     {
-        title: "Website Design",
-        description: "Modern responsive websites that convert visitors into customers.",
+        title: "Business Design",
+        description: "Crafting visually appealing and user-friendly websites that reflect your brand identity.",
         icon: Monitor,
     },
     {
-        title: "SEO Optimization",
-        description: "Improve your search rankings and increase visibility.",
+        title: "Solutions SEO",
+        description: "Optimizing your website to rank higher in search engine results and attract more organic traffic.",
         icon: Search,
     },
     {
         title: "Digital Marketing",
-        description: "Reach more customers with targeted online campaigns.",
+        description: "Promoting your business through targeted online campaigns to reach your ideal audience.",
         icon: Megaphone,
     },
     {
         title: "Performance Optimization",
-        description: "Fast-loading websites optimized for conversions.",
+        description: "Enhancing website speed, responsiveness, and overall performance to provide a seamless user experience.",
         icon: Gauge,
     },
 ];
