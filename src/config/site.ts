@@ -1,20 +1,20 @@
 export const siteConfig = {
     company: {
-        name: "Aidance",
-        legalName: "Aidance Agency",
-        tagline: "Modern Websites That Grow Businesses",
+        name: "Company",
+        legalName: "Company Inc.",
+        tagline: "Company Tagline Amazing!",
         description:
-            "Aidance is a digital marketing agency specializing in modern web design, SEO, and digital solutions that help businesses grow online.",
+            "Company is a great efficient company that provides amazing services to help you grow your business and achieve your goals.",
 
         founded: 2026,
     },
 
     contact: {
-        email: "hello@aidanceagency.com",
+        email: "hello@companyamazing.com",
 
-        phone: "+63 912 345 6789",
+        phone: "+67 967 676 6767",
 
-        location: "Bulacan, Philippines",
+        location: "Sheesh, Amazing City, Country",
     },
 
     social: {
